@@ -11,7 +11,7 @@ An update will come in the future to add a command to the main folder of this re
 ## Requirements
 * For an easy method of deploying the OEM Setup Shell, grab and install this as well as the oem-setup-shell repository contents: https://github.com/feren-OS/oem-config
 
-* You will also need to either have Plasma or Cinnamon installed as a desktop environment, as well as either LightDM or SDDM installed as the default DM before you reboot after having deployed OEM Setup to run on next boot. If you need any other DEs or DMs, you will need to edit the oem-config-prepare command to add your customisations for your Desktop Environment and your DM, as well as adding any optional restrictions and such to the DE in that combination. If you do add any extra DE and DM support, however, a **Pull Request** to add that support to this project is always welcomed.
+* You will also need to either have Plasma or Cinnamon installed as a desktop environment, as well as either LightDM or SDDM installed as the default DM before you reboot after having deployed OEM Setup to run on the next boot. If you need any other DEs or DMs, you will need to edit the oem-config-prepare command to add your customisations for your Desktop Environment and your DM, as well as adding any optional restrictions and such to the DE in that combination. If you do add any extra DE and DM support, however, a **Pull Request** to add that support to this project is always welcomed.
 
 * SystemD, because the stuff that runs on bootup to prepare the Feren OEM Setup once deployed is all SystemD Services for now
 
